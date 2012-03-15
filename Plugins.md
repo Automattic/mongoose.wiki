@@ -1,0 +1,11 @@
+Some available mongoose plugins are listed below. Add your own :)
+
+- [mongoose-auth](https://github.com/bnoguchi/mongoose-auth) - A drop in solution for your auth needs. Currently supports Password, Facebook, Twitter, Github, and more.
+- [mongoose-dbref](https://github.com/goulash1971/mongoose-dbref) - An alternative DBRef option
+- [mongoose-flatmatcher](https://github.com/marksweiss/mongoose-flatmatcher) - A query pre-processor that maps flat name/value pairs to schemas 
+- [mongoose-joins](https://github.com/goulash1971/mongoose-joins) - Adds simple join support
+- [mongoose-keywordize](https://github.com/aheckmann/mongoose-keywordize) - Effortless keyword generation
+- [mongoose-ttl](https://github.com/aheckmann/mongoose-ttl) - TTL support
+- [mongoose-types](https://github.com/bnoguchi/mongoose-types) - Adds several additional types (e.g., Email) that you can use in your Schema declarations
+
+
