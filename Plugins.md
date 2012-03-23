@@ -1,0 +1,1 @@
+* [mongoose-amqp-plugin](https://github.com/jamescarr/mongoose-amqp-plugin) - Enables mongoose models to publish themselves to a rabbitMQ broker on save or removal.
