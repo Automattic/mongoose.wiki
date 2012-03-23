@@ -1,3 +1,5 @@
+# Plugins
+
 Some available mongoose plugins are listed below. Add your own :)
 
 - [mongoose-auth](https://github.com/bnoguchi/mongoose-auth) - A drop in solution for your auth needs. Currently supports Password, Facebook, Twitter, Github, and more.
@@ -8,4 +10,6 @@ Some available mongoose plugins are listed below. Add your own :)
 - [mongoose-ttl](https://github.com/aheckmann/mongoose-ttl) - TTL support
 - [mongoose-types](https://github.com/bnoguchi/mongoose-types) - Adds several additional types (e.g., Email) that you can use in your Schema declarations
 
+# Projects
 
+None yet. Share your own!
