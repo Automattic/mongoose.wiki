@@ -2,6 +2,7 @@
 
 Some available mongoose plugins are listed below. Add your own :)
 
+- [mongoose-amqp-plugin](https://github.com/jamescarr/mongoose-amqp-plugin) - Enables mongoose models to publish themselves to a rabbitMQ broker on save or removal.
 - [mongoose-auth](https://github.com/bnoguchi/mongoose-auth) - A drop in solution for your auth needs. Currently supports Password, Facebook, Twitter, Github, and more.
 - [mongoose-dbref](https://github.com/goulash1971/mongoose-dbref) - An alternative DBRef option
 - [mongoose-flatmatcher](https://github.com/marksweiss/mongoose-flatmatcher) - A query pre-processor that maps flat name/value pairs to schemas 
