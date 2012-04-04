@@ -10,6 +10,7 @@ Some available mongoose plugins are listed below. Add your own :)
 - [mongoose-keywordize](https://github.com/aheckmann/mongoose-keywordize) - Effortless keyword generation
 - [mongoose-ttl](https://github.com/aheckmann/mongoose-ttl) - TTL support
 - [mongoose-types](https://github.com/bnoguchi/mongoose-types) - Adds several additional types (e.g., Email) that you can use in your Schema declarations
+- [mongoose-denormalize](https://github.com/scttnlsn/mongoose-denormalize) - Bidirectional denormalization of fields from referenced models
 
 # Projects
 
