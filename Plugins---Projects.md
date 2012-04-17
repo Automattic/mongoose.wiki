@@ -11,6 +11,7 @@ Some available mongoose plugins are listed below. Add your own :)
 - [mongoose-ttl](https://github.com/aheckmann/mongoose-ttl) - TTL support
 - [mongoose-types](https://github.com/bnoguchi/mongoose-types) - Adds several additional types (e.g., Email) that you can use in your Schema declarations
 - [mongoose-denormalize](https://github.com/scttnlsn/mongoose-denormalize) - Bidirectional denormalization of fields from referenced models
+- [mongoose-alias-fileds](https://github.com/ramiel/Alias-Field-Mongoose-plugin) - Use aliased field name to reduce memory footprint
 
 # Projects
 
