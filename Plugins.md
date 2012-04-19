@@ -1,0 +1,1 @@
+**[This Page has moved here](https://github.com/LearnBoost/mongoose/wiki/Plugins---Projects)**
