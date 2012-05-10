@@ -9,6 +9,7 @@ Some available mongoose plugins are listed below. Add your own :)
 - [mongoose-joins](https://github.com/goulash1971/mongoose-joins) - Adds simple join support
 - [mongoose-keywordize](https://github.com/aheckmann/mongoose-keywordize) - Effortless keyword generation
 - [mongoose-ttl](https://github.com/aheckmann/mongoose-ttl) - TTL support
+- [mongoose-troop](https://github.com/tblobaum/mongoose-troop) - A collection of plugins including: simple access control list/permissions, simple authentication and registration, created and modified timestamps, url-friendly copies of string properties, search-friendly array of stemmed words from string properties, pub/sub documents with redis, query pagination, objectID encryption / decryption, pre-built REST controllers, document merging, getdbrefs, removeDefaults
 - [mongoose-types](https://github.com/bnoguchi/mongoose-types) - Adds several additional types (e.g., Email) that you can use in your Schema declarations
 - [mongoose-denormalize](https://github.com/scttnlsn/mongoose-denormalize) - Bidirectional denormalization of fields from referenced models
 - [mongoose-alias-fields](https://github.com/ramiel/Alias-Field-Mongoose-plugin) - Use aliased field names to reduce memory footprint
