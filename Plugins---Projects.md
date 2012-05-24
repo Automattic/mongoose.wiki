@@ -13,6 +13,7 @@ Some available mongoose plugins are listed below. Add your own :)
 - [mongoose-types](https://github.com/bnoguchi/mongoose-types) - Adds several additional types (e.g., Email) that you can use in your Schema declarations
 - [mongoose-denormalize](https://github.com/scttnlsn/mongoose-denormalize) - Bidirectional denormalization of fields from referenced models
 - [mongoose-alias-fields](https://github.com/ramiel/Alias-Field-Mongoose-plugin) - Use aliased field names to reduce memory footprint
+- [mongoose-uniqueslugs](https://github.com/punkave/mongoose-uniqueslugs) - Automatically ensure unique slugs based on any field in a collection in a concurrency-safe way
 
 # Projects
 
