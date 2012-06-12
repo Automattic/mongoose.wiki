@@ -14,6 +14,7 @@ Some available mongoose plugins are listed below. Add your own :)
 - [mongoose-denormalize](https://github.com/scttnlsn/mongoose-denormalize) - Bidirectional denormalization of fields from referenced models
 - [mongoose-alias-fields](https://github.com/ramiel/Alias-Field-Mongoose-plugin) - Use aliased field names to reduce memory footprint
 - [mongoose-uniqueslugs](https://github.com/punkave/mongoose-uniqueslugs) - Automatically ensure unique slugs based on any field in a collection in a concurrency-safe way
+- [mongoose-lifecycle](https://github.com/fzaninotto/mongoose-lifecycle) - Add lifecycle events to model objects
 
 # Projects
 
