@@ -15,6 +15,7 @@ Some available mongoose plugins are listed below. Add your own :)
 - [mongoose-alias-fields](https://github.com/ramiel/Alias-Field-Mongoose-plugin) - Use aliased field names to reduce memory footprint
 - [mongoose-uniqueslugs](https://github.com/punkave/mongoose-uniqueslugs) - Automatically ensure unique slugs based on any field in a collection in a concurrency-safe way
 - [mongoose-lifecycle](https://github.com/fzaninotto/mongoose-lifecycle) - Add lifecycle events to model objects
+- [mongoose-plugins](https://github.com/truepattern/mongoose-plugins) - Bunch of mongoose plugins including express CRUD helpers, Auth (UserSchema) wrapper for mongoose-auth
 
 # Projects
 
