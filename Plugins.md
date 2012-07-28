@@ -1,1 +1,8 @@
-**[This Page has moved here](https://github.com/LearnBoost/mongoose/wiki/Plugins---Projects)**
+# Plugins
+
+###NEW!
+
+Search **any** module related to mongoose in npm! http://mongooseplugins.herokuapp.com/
+
+<br>
+<br>
