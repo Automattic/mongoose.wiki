@@ -2,7 +2,7 @@
 
 ###NEW!
 
-Search **any** module related to mongoose in npm! http://mongooseplugins.herokuapp.com/
+Search **any** module related to mongoose in npm! http://plugins.mongoosejs.com/
 
 <br>
 <br>
