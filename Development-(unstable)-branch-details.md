@@ -4,7 +4,7 @@ An unstable branch may have larger, potentially breaking changes that will occur
 
 ### Where are the docs?
 
-[http://mongoosejs.com/docs/unstable](http://mongoosejs.com/docs/unstable)
+[http://mongoosejs.com/docs/unstable/](http://mongoosejs.com/docs/unstable/)
 
 ### Where is the code?
 
