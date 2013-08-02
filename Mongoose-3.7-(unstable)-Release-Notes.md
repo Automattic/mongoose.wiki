@@ -1,5 +1,3 @@
-## Mongoose 3.7 (unstable)
-
 Beginning with this release, the Mongoose project has moved to a release versioning approach similar to the [MongoDB](http://www.mongodb.org) and [Node.js](http://nodejs.org) projects. All odd numbered minor versions are to be considered _unstable_ where you should expect larger, potentially breaking changes to occur during iteration towards the next even numbered (stable) release. 
 
 We feel this approach provides a cleaner, more consistent way to describe and iterate on new code branches than tagging pre-releases as "beta0", "beta1", etc.
