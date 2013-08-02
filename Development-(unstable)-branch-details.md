@@ -14,3 +14,5 @@ An unstable branch may have larger, potentially breaking changes that will occur
 The code is available in the master branch of the [Github repository](https://github.com/LearnBoost/mongoose/commits/master).
 
 ### How do I install it?
+
+The same way you install any npm module at a specific version. For example, to install mongoose 3.7.0: `npm install mongoose@3.7.0`.
