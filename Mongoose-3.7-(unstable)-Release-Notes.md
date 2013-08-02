@@ -264,3 +264,15 @@ Use [Query#read](http://mongoosejs.com/docs/api.html#query_Query-read) instead w
 ## Promise#addBack is deprecated
 
 Use [Promise#onResolve](http://mongoosejs.com/docs/api.html#promise_Promise-onResolve) instead.
+
+## Promise#addCallback is deprecated
+
+Use [Promise#onFulFill](http://mongoosejs.com/docs/api.html#promise_Promise-onFulFill) instead.
+
+## Promise#addErrback is deprecated
+
+Use [Promise#onReject](http://mongoosejs.com/docs/api.html#promise_Promise-onReject) instead.
+
+## Promise#complete is deprecated
+
+Use [Promise#fulfill](http://mongoosejs.com/docs/api.html#promise_Promise-fulfill) instead.
