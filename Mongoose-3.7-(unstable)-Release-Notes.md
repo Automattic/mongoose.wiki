@@ -30,9 +30,9 @@ Mongoose 3.7 brings with it some significant changes under the hood. What follow
 - [deprecated: Query#centerSphere - use `Query#circle()` instead.](./3.7-(unstable\)-Release-Notes#querycentersphere-is-deprecated)
 - [deprecated: Query#slaveOk](./3.7-(unstable\)-Release-Notes#queryslaveok-is-deprecated)
 - [deprecated: promise#addBack](./3.7-(unstable\)-Release-Notes#promiseaddback-is-deprecated)
-- [deprecated: promise#addCallback](./3.7-(unstable\)-Release-Notes#)
-- [deprecated: promise#addErrback](./3.7-(unstable\)-Release-Notes#)
-- [deprecated: promise#complete](./3.7-(unstable\)-Release-Notes#)
+- [deprecated: promise#addCallback](./3.7-(unstable\)-Release-Notes##promiseaddcallback-is-deprecated)
+- [deprecated: promise#addErrback](./3.7-(unstable\)-Release-Notes##promiseadderrback-is-deprecated)
+- [deprecated: promise#complete](./3.7-(unstable\)-Release-Notes##promisecomplete-is-deprecated)
 
 ## geoSearch
 
