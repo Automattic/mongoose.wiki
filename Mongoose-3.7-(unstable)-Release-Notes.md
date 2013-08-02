@@ -28,11 +28,11 @@ Mongoose 3.7 brings with it some significant changes under the hood. What follow
 - [deprecated: query#nearSphere - use `Query#near()` with the `spherical` option instead](./3.7-(unstable\)-Release-Notes#nearsphere-deprecated)
 - [deprecated: Query#center - use `Query#circle()` instead.](./3.7-(unstable\)-Release-Notes#querycenter-is-deprecated)
 - [deprecated: Query#centerSphere - use `Query#circle()` instead.](./3.7-(unstable\)-Release-Notes#querycentersphere-is-deprecated)
-- [deprecated: Query#slaveOk](./3.7-(unstable)-Release-Notes#queryslaveok-is-deprecated)
-- [deprecated: promise#addBack](./3.7-(unstable)-Release-Notes#promiseaddback-is-deprecated)
-- [deprecated: promise#addCallback](./3.7-(unstable)-Release-Notes#)
-- [deprecated: promise#addErrback](./3.7-(unstable)-Release-Notes#)
-- [deprecated: promise#complete](./3.7-(unstable)-Release-Notes#)
+- [deprecated: Query#slaveOk](./3.7-(unstable\)-Release-Notes#queryslaveok-is-deprecated)
+- [deprecated: promise#addBack](./3.7-(unstable\)-Release-Notes#promiseaddback-is-deprecated)
+- [deprecated: promise#addCallback](./3.7-(unstable\)-Release-Notes#)
+- [deprecated: promise#addErrback](./3.7-(unstable\)-Release-Notes#)
+- [deprecated: promise#complete](./3.7-(unstable\)-Release-Notes#)
 
 ## geoSearch
 
