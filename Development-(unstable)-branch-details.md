@@ -12,4 +12,4 @@ The code is available in the master branch of the [Github repository](https://gi
 
 ### How do I install it?
 
-The same way you install any npm module at a specific version. For example, to install mongoose 3.7.0: `npm install mongoose@3.7.0`.
+The same way you install any npm module at a specific version except you specify "unstable" for the version. `npm install mongoose@unstable`.
